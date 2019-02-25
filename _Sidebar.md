@@ -31,7 +31,7 @@
 * [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document)
 * [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 
-* [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+* [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible)
      * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Implementation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
