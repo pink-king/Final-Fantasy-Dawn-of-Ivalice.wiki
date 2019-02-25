@@ -29,8 +29,23 @@
      * [Last Words](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+
 * [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Implementation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Samples](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+   
 * [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Art Style](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Color Palettes](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [UI](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+         * [Main Menu](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+         * [Font](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+
 * [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
