@@ -22,7 +22,11 @@
      * [10. Similar gammes](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 
 * [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-
+     * [Entry point](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Game Pillars](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [New Genres](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [New Style Art](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Last Words](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
