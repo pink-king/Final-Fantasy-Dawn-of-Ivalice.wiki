@@ -1,7 +1,0 @@
-  * [Home](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-  * [Installation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Installation)
-  * [Usage](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Usage)
-    * [Tutorial mode](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Roadmap)
