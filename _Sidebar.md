@@ -39,6 +39,7 @@
      * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
    
 * [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible)
+     * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Art Style](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
          * [Characters](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
