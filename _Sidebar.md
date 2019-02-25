@@ -8,7 +8,7 @@
     
 * [General Analysis of the original game: FF Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics)
   * [TRPG Genre](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#the-trpg-genre)
-  * [Final Fantasy Theme](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+  * [Final Fantasy Theme](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#final-fantasy-theme)
   * [Final Fantasy Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#final-fantasy-tactics)
      * [1. History](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#history)
      * [2. Technical Profile](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#technical-profile)
