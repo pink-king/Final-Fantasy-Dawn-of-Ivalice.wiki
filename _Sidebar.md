@@ -56,4 +56,10 @@
 
 * [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/7.-Tech-Design-Document)
 * [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/8.-QA-Plan)
+   * [Tools Used](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#tools-used)
+   * [Milestone Delivery Protocol](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#milestone-delivery-protocol)
+   * [Workflow Used](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#workflows-used)
+   * [Bug Report Parameters](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#bug-report-parameters)
+   * [Process for Quality Assurance & Quality Testing](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#process-for-quality-assurance--quality-testing)
+  
 * [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan)
