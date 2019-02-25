@@ -12,7 +12,7 @@
   * [Final Fantasy Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [1. History](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [2. Technical Profile](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [3. Plot and Narrative](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [3. Plot and Narrative](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Plot-&-Narrative)
      * [4. Final Fantasy Tactics Advance](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [5. Final Fantasy XII](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [6. Final Fantasy Tactics Advance 2: Grimoire of the Rift](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
