@@ -30,6 +30,12 @@
 
 * [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document)
 * [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document)
+     * [UI Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document#ui-document)
+         * [Menu Menu](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document#main-menu)
+         * [In Game](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document#in-game)
+         * [Pause Menu](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document#pause-menu)
+         * [Buildings](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document#buildings)
+         * [Victory Screen](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document#victory-screen)
 
 * [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible)
      * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible#description)
