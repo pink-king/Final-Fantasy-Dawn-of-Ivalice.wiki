@@ -53,5 +53,5 @@
      * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 
 * [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/7.-Tech-Design-Document)
-* [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-* [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+* [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/8.-QA-Plan)
+* [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan)
