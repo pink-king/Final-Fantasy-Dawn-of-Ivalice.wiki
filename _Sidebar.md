@@ -32,11 +32,11 @@
 * [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document)
 
 * [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible)
-     * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [Implementation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [Samples](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+     * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible#description)
+     * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible#references)
+     * [Implementation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible#implementation)
+     * [Samples](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible#samples)
+     * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible#technical-guidelines)
    
 * [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible)
      * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
