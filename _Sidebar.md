@@ -38,7 +38,7 @@
      * [Samples](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
    
-* [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+* [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible)
      * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Art Style](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
          * [Characters](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
@@ -52,6 +52,6 @@
          * [Font](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 
-* [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+* [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/7.-Tech-Design-Document)
 * [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 * [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
