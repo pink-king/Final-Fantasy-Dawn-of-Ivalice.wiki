@@ -6,7 +6,7 @@
   * [License](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
   * [Table of Contents](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
     
-* [General Analysis of the original game: FF Tactics Advance](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+* [General Analysis of the original game: FF Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
   * [RPG Genre](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
   * [Final Fantasy Theme](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
   * [Final Fantasy Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
