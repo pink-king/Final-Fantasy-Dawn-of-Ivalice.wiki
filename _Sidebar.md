@@ -85,7 +85,7 @@
         * [3. Name Conventions](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible#3-name-conventions)
         * [4. Art Tools](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible#4-art-tools)
 
-      * [Assets](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible#assets)
+     * [Assets](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible#assets)
 
 * [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/7.-Tech-Design-Document)
 * [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/8.-QA-Plan)
