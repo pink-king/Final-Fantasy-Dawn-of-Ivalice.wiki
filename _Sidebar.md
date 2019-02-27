@@ -96,7 +96,9 @@
    * [Process for Quality Assurance & Quality Testing](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/8.-QA-Plan#process-for-quality-assurance--quality-testing)
   
 * [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan)
-  * [General Calendar of work](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#General-Calendar-of-work)
-  * [Risks and contingency list](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#Risks-and-contingency)
-  * [Sprint postmortems](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#Sprint-postmortems)
-  * [Average time deviation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#Average-time-deviation)
+  * [General Calendar of work](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#general-calendar-of-work)
+    * [Sprints](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#sprints)
+    * [Versions and milestones](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#versions-and-milestones)
+  * [Risks and contingency list](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#risks-and-contingency)
+  * [Sprint postmortems](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#sprint-postmortems)
+  * [Average time deviation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#average-time-deviation)
