@@ -99,7 +99,7 @@
   * [Production plan tools workflow]( https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#general-production-plan-tool-workflow-overview)
   * [General Calendar of work](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#general-calendar-of-work)
     * [Sprints](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#sprints)
-    * [Versions and milestones](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#versions-and-milestones)
+    * [Versions and milestones](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#version-milestones)
   * [Risks and contingency list](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#risks-and-contingency)
   * [Sprint postmortems](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#sprint-postmortems)
   * [Average time deviation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan#average-time-deviation)
