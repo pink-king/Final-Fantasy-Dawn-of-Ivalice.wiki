@@ -6,6 +6,9 @@ Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics 
 
 # Pink King Games
 
+<p align="center">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/Logo.png" width="512">
+
 Pink King Games it's a new company of videogames born in Terrassa, Catalonia. This company has been created by a group of seven students of CITM(UPC). The members previously worked in similar projects and this moment is the first time that they work together.
 
 This company has three pillars: 
@@ -76,11 +79,23 @@ Now we present the team:
 
 Our company thinks that the relationship with the audience is very important for this we update our social media frequently with development of the game. This method allows us to show us with total transparency to the consumer. We also value the feedback of the followers and listen to the ideas that they propose to improve the game.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEAmxcg_uoBR-TY8P-Gth-tfC7CNRhw78V0T-NkyiLI7MewSSP) **Twitter:**[@PinKingGames](https://twitter.com/PinkKingGames)
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx01qqX9_VUgYEm21zSHTEbNqz7LcCIcfHIerW3RSsozxsVzRf) **Instagram**: [@pinkking_games](https://www.instagram.com/pinkking_games/)
+<p align="center">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/twitter.png" width="150">
+<p align="center">
+<a href="https://twitter.com/PinkKingGames">@PinKingGames</a>
+ 
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoXUsDPSnQfRi46zrj-PgCGsGnAvC7hFEdyVekgkPOHvvHeDJC)**Youtube**: [@PinkKing_Games](https://www.youtube.com/channel/UCIPDvRkdBphrM7Lle0wrIcA/featured)
+<p align="center">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/instagram.png" width="250">
+<p align="center">
+<a href="https://www.instagram.com/pinkking_games/">@pinkking_games</a>
+ 
+
+<p align="center">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/youtube.png" width="180">
+<p align="center">
+<a href="https://www.youtube.com/channel/UCIPDvRkdBphrM7Lle0wrIcA/featured">@PinkKing_Games</a>
 
 For any question, contact us here:
 
@@ -88,13 +103,20 @@ PinkKingGames@gmail.com
 
 # License
 
-> MIT License
+     MIT License
 
-> Copyright 2019 Pink King Games
+     Copyright 2019 Pink King Games
 
-> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+     Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated 
+     documentation files (the "Software"), to deal in the Software without restriction, including without limitation the 
+     rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to 
+     permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
-> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+     The above copyright notice and this permission notice shall be included in all copies or substantial portions of the 
+     Software.
 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+     THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE 
+     WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR 
+     COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR 
+     OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
