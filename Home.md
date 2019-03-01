@@ -2,17 +2,25 @@ Welcome minions
 
 # Final Fantasy: Dawn of Ivalice
 
-Final Fantasy: Dawn of Ivalice is a new version of Final fantasy tactics for nintendo advance. In Dawn of Ivalice our protagonist open the different parchment. In this parchment Marche and his friends will wake up inside a dangeon where they must reach different levels for return to the world that they knew.
+Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics for Nintendo Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this parchment, Marche and his friends will wake up inside a dungeon where they must reach different levels for return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
 
 # Pink King Games
 
-Pink King Games it's a new company of videogames borned in Terrassa, Catalonia. This company has been created by a group of sevent students of CITM(UPC). The members previously worked in similars projects and this moment is the fist time that they works together.
+Pink King Games it's a new company of videogames born in Terrassa, Catalonia. This company has been created by a group of seven students of CITM(UPC). The members previously worked in similar projects and this moment is the first time that they work together.
 
-This company have three pillars: Attract, play and keep. Following this pillars we hope create games that thrill our players and have specting for the new jobs.
+This company has three pillars: 
+
+* Attract people with a good product.
+
+* People play the game.
+
+* keep with us because the product accomplishes with his expectations. 
+
+Following these pillars, we hope to create games that thrill our players and have spectating for the new jobs.
 
 # The Team 
 
-We need different people to take responsability for different areas. In this way the entire team can give their opinion but the last decision has it the manager of the area and the leader. 
+we need each member to take responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager of the area and the leader. 
 
 Now we present the team:
 
@@ -20,7 +28,7 @@ Now we present the team:
 
 * **Github account:** [Sebi-Lopez](https://github.com/Sebi-Lopez)
 
-**Managment**: José Antonio Prieto
+**Management**: José Antonio Prieto
 
 * **Github account:** [peterMcP](https://github.com/peterMcP)
 
@@ -44,6 +52,40 @@ Now we present the team:
 
 * **Github account:** [GerardClotet](https://github.com/GerardClotet)
 
+# Index
+
+* [General Analysis of the original game: FF Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics)
+
+* [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-General-Analysis-of-our-game:-FF-Dawn-of-Ivalice)
+
+* [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document)
+
+* [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document)
+
+* [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible)
+
+* [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible)
+
+* [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/7.-Tech-Design-Document)
+
+* [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/8.-QA-Plan)
+
+* [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan)
+
+# Social Media
+
+Our company thinks that the relationship with the audience is very important for this we update our social media frequently with development of the game. This method allows us to show us with total transparency to the consumer. We also value the feedback of the followers and listen to the ideas that they propose to improve the game.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEAmxcg_uoBR-TY8P-Gth-tfC7CNRhw78V0T-NkyiLI7MewSSP) **Twitter:**[@PinKingGames](https://twitter.com/PinkKingGames)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx01qqX9_VUgYEm21zSHTEbNqz7LcCIcfHIerW3RSsozxsVzRf) **Instagram**: [@pinkking_games](https://www.instagram.com/pinkking_games/)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoXUsDPSnQfRi46zrj-PgCGsGnAvC7hFEdyVekgkPOHvvHeDJC)**Youtube**: [@PinkKing_Games](https://www.youtube.com/channel/UCIPDvRkdBphrM7Lle0wrIcA/featured)
+
+For any question, contact us here:
+
+PinkKingGames@gmail.com
+
 # License
 
 > MIT License
@@ -55,13 +97,4 @@ Now we present the team:
 > The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-# Social Media
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEAmxcg_uoBR-TY8P-Gth-tfC7CNRhw78V0T-NkyiLI7MewSSP) **Twitter:**[@PinKingGames](https://twitter.com/PinkKingGames)
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx01qqX9_VUgYEm21zSHTEbNqz7LcCIcfHIerW3RSsozxsVzRf) **Instagram**: [@pinkking_games](https://www.instagram.com/pinkking_games/)
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoXUsDPSnQfRi46zrj-PgCGsGnAvC7hFEdyVekgkPOHvvHeDJC)**Youtube**: [@PinkKing_Games](https://www.youtube.com/channel/UCIPDvRkdBphrM7Lle0wrIcA/featured)
-
 
