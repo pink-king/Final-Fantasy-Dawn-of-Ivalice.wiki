@@ -13,7 +13,7 @@
      * [1. History](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#history)
      * [2. Technical Profile](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#technical-profile)
      * [3. Plot and Narrative](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#plot-and-narrative)
-     * [4. The Final Fantasy Tactics Series - Franchise](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#final-fantasy-tactics-series---franchise)
+     * [4. The Final Fantasy Tactics Series - Franchise](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#the-final-fantasy-tactics-series---franchise)
        * [4.1 - Final Fantasy Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#final-fantasy-tactics-1997---playstation)
        * [4.2 - Final Fantasy Tactics Advance](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#final-fantasy-tactics-advance-2003---gameboy-advance)
        * [4.3 - Final Fantasy Tactics Advance 2: Grimoire of the Rift](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#final-fantasy-tactics-a2-grimoire-of-the-rift)
