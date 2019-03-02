@@ -1,8 +1,6 @@
-Welcome minions
-
 # Final Fantasy: Dawn of Ivalice
 
-Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics for Nintendo Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this parchment, Marche and his friends will wake up inside a dungeon where they must reach different levels for return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
+Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics for Nintendo Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this parchment, Marche and his friends will wake up inside a dungeon where they must reach different levels for a return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
 
 # Pink King Games
 
@@ -77,7 +75,7 @@ Now we present the team:
 
 # Social Media
 
-Our company thinks that the relationship with the audience is very important for this we update our social media frequently with development of the game. This method allows us to show us with total transparency to the consumer. We also value the feedback of the followers and listen to the ideas that they propose to improve the game.
+Our company thinks that the relationship with the audience is very important for this we update our social media frequently with the development of the game. This method allows us to show us with total transparency to the consumer. We also value the feedback of the followers and listen to the ideas that they propose to improve the game.
 
 
 <p align="center">
