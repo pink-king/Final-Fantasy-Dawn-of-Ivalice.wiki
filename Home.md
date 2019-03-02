@@ -1,6 +1,6 @@
 # Final Fantasy: Dawn of Ivalice
 
-Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics for Nintendo Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this parchment, Marche and his friends will wake up inside a dungeon where they must reach different levels for a return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
+Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics for Nintendo Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this, Marche and his friends will wake up inside a dungeon where they must reach different levels for a return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
 
 # Pink King Games
 
@@ -19,9 +19,9 @@ This company has three pillars:
 
 Following these pillars, we hope to create games that thrill our players and have spectating for the new jobs.
 
-# The Team 
+# Team 
 
-we need each member to take responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager of the area and the leader. 
+we need each member to take responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager of the area and the leader. When the decision affects more than one area, all managers of these areas must agree with them. in the case of not reaching a conclusion, leader decide. 
 
 Now we present the team:
 
