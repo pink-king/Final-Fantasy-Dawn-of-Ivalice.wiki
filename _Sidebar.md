@@ -24,7 +24,7 @@
      * [9. Market positioning](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#market-positioning)
      * [10. Similar games](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#similar-games)
 
-* [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-General-Analysis-of-our-game:-FF-Dawn-of-Ivalice)
+* [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process)
      * [Entry point](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Game Pillars](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [New Genres](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
