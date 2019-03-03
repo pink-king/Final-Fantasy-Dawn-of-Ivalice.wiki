@@ -24,10 +24,14 @@
      * [9. Market positioning](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#market-positioning)
      * [10. Similar games](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#similar-games)
 
-* [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process)
-     * [Entry point](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [Game Pillars](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [New Genres](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
+* [Transition Process](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process)
+     * [First Thoughts](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process#first-thoughts)
+     * [What we aim](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process#what-we-aim)
+     * [Taking References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process#taking-references)
+          * [Action RPG](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process#action-rpg)
+          * [MOBA](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process#moba)
+          * [Rogue-Like](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process#roguelike)
+     * [Summary](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-Transition-Process#summary)
      * [New Style Art](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Last Words](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 
