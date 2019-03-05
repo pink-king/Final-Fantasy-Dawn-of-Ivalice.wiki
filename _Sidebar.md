@@ -40,7 +40,7 @@
      * [Narrative Structure](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#narrative-structure)
      * [Controls](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#controls)
      * [Gameplay Features](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#gameplay-features)
-     * [Levels design](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#all-maps-drawn)
+     * [Level design](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#all-maps-drawn)
      * [Units/AI/Items](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#unitsaibuildingsitems-stats) 
      * [Quests & Puzzles](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#quests-and-puzzles-with-solutions)
 
