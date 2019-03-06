@@ -77,27 +77,24 @@ Now we present the team:
 
 Our company thinks that the relationship with the audience is very important for this we update our social media frequently with the development of the game. This method allows us to show us with total transparency to the consumer. We also value the feedback of the followers and listen to the ideas that they propose to improve the game.
 
+<p align="center">
+<a href="https://twitter.com/PinkKingGames">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/twitter.png"  width="164">
 
-<p align="center">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/twitter.png" width="150">
-<p align="center">
-<a href="https://twitter.com/PinkKingGames">@PinKingGames</a>
- 
+<a href="https://www.instagram.com/pinkking_games/">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/instagram.png"  width="300">
 
-<p align="center">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/instagram.png" width="250">
-<p align="center">
-<a href="https://www.instagram.com/pinkking_games/">@pinkking_games</a>
- 
-
-<p align="center">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/youtube.png" width="180">
-<p align="center">
-<a href="https://www.youtube.com/channel/UCIPDvRkdBphrM7Lle0wrIcA/featured">@PinkKing_Games</a>
+<a href="https://www.youtube.com/channel/UCIPDvRkdBphrM7Lle0wrIcA/featured">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/youtube.png"  width="200">
+</p>
 
 For any question, contact us here:
 
-PinkKingGames@gmail.com
+<p align="center">
+<a href="https://mail.google.com/mail/u/0/#inbox?compose=CllgCKCCSPPWmmlpfKvWsQKZvHRQknqSSTDNqLQcsgFCrbzNdbSrSsxXSngpKfjLFMLGQtsvnBB">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/gmail.png"  PinkKingGames@gmail.com width="164">
+</p>
+
 
 # License
 
