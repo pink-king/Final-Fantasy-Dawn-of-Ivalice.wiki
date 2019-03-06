@@ -91,7 +91,7 @@ Our company thinks that the relationship with the audience is very important for
 For any question, contact us here:
 
 <p align="center">
-<a href="https://mail.google.com/mail/u/0/#inbox?compose=CllgCKCCSPPWmmlpfKvWsQKZvHRQknqSSTDNqLQcsgFCrbzNdbSrSsxXSngpKfjLFMLGQtsvnBB">
+<a href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWrRnXvVDvRjDGjvjgcTVPdlVKZpgSClBQFrZCfVLRcKgRBkBzqSBqtgxpjxTJRVJfGfmJfqG">
 <img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/gmail.png"  PinkKingGames@gmail.com width="164">
 </p>
 
