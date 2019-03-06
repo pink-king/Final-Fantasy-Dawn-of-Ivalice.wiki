@@ -92,7 +92,7 @@ For any question, contact us here:
 
 <p align="center">
 <a href="https://mail.google.com/mail/u/0/#inbox?compose=new">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/gmail.png"   width="82">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/gmail.png"   width="90">
 <p align="center">
 PinkKingGames@gmail.com
 </p>
