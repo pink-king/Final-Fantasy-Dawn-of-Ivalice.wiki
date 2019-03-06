@@ -79,20 +79,22 @@ Our company thinks that the relationship with the audience is very important for
 
 <p align="center">
 <a href="https://twitter.com/PinkKingGames">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/twitter.png"  width="164">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/twitter.png"  width="82">
 
 <a href="https://www.instagram.com/pinkking_games/">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/instagram.png"  width="300">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/instagram.png"  width="150">
 
 <a href="https://www.youtube.com/channel/UCIPDvRkdBphrM7Lle0wrIcA/featured">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/youtube.png"  width="200">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/youtube.png"  width="100">
 </p>
 
 For any question, contact us here:
 
 <p align="center">
-<a href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWrRnXvVDvRjDGjvjgcTVPdlVKZpgSClBQFrZCfVLRcKgRBkBzqSBqtgxpjxTJRVJfGfmJfqG">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/gmail.png"  PinkKingGames@gmail.com width="164">
+<a href="https://mail.google.com/mail/u/0/#inbox?compose=new">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/gmail.png"   width="82">
+<p align="center">
+PinkKingGames@gmail.com
 </p>
 
 
