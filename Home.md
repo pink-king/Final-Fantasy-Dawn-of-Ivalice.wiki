@@ -6,6 +6,7 @@ Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics 
 
 <p align="center">
 <img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/Logo.png" width="512">
+</p>
 
 Pink King Games it's a new company of videogames born in Terrassa, Catalonia. This company has been created by a group of seven students of CITM(UPC). The members previously worked in similar projects and this moment is the first time that they work together.
 
