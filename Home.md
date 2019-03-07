@@ -21,6 +21,14 @@ Following these pillars, we hope to create games that thrill our players and hav
 
 # Team 
 
+<p align="center">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/team.jpg" width="512">
+</p>
+<p align="center">
+<a> Starting for left-up Marc doctor, Pol Racasens, Dídac Llop, Sebastian López, Carlos Peña, Gerard Clotet, Jose Antonio Prieto.</a>
+</p>
+
+
 we need each member to take responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager of the area and the leader. When the decision affects more than one area, all managers of these areas must agree with them. in the case of not reaching a conclusion, leader decide. 
 
 Now we present the team:
