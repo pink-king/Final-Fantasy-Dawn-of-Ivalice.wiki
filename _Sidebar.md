@@ -43,6 +43,7 @@
      * [Main Core Loop](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#main-core-loop)
      * [Objectives](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#-objectives)
      * [Level design](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#all-maps-drawn)
+     * [Combat System](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#combat-system)
      * [Controls](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#controls)
      * [Units/AI/Items](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#unitsaibuildingsitems-stats) 
      * [Quests & Puzzles](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#quests-and-puzzles-with-solutions)
