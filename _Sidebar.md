@@ -42,7 +42,7 @@
      * [Gameplay Features](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#gameplay-features)
      * [Main Core Loop](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#main-core-loop)
      * [Objectives](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#-objectives)
-     * [F.O.V. (Field of Wiev)](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#fov-field-of-view)
+     * [F.O.V. (Field of View)](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#fov-field-of-view)
      * [Level design](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#all-maps-drawn)
      * [Combat System](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#combat-system)
      * [Controls](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document#controls)
