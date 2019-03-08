@@ -82,6 +82,8 @@ The team:
 
 * [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan)
 
+* [Annexos](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/10.-Annex)
+
 # Social Media
 
 Our company thinks that the relationship with the audience is very important. That's why we update our social media frequently with updates of the development of the game. This method allows us to show ourselves with total transparency to the consumer. We also value a lot the feedback of the followers and listen to the ideas that they propose to improve the game.
