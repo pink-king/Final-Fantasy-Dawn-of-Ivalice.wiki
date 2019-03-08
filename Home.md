@@ -1,6 +1,6 @@
 # Final Fantasy: Dawn of Ivalice
 
-Final Fantasy: Dawn of Ivalice is a new version for PC of Final fantasy tactics for Nintendo Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this, Marche and his friends will wake up inside a dungeon where they must reach different levels for a return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
+Final Fantasy: Dawn of Ivalice is a new version for PC of Final Fantasy Tactics Advance, for GameBoy Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this, Marche and his friends will wake up inside a dungeon where they must reach different levels for a return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
 
 # Pink King Games
 
