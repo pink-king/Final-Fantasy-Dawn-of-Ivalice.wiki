@@ -12,13 +12,13 @@ Pink King Games it's a new company of videogames born in Terrassa, Catalonia. Th
 
 This company has three pillars: 
 
-* Attract people with a good product.
+* **Attract** people with a good product.
 
-* People play the game.
+* People **play** the game.
 
-* keep with us because the product accomplishes with his expectations. 
+* **Stick with us** because the product accomplishes their expectations. 
 
-Following these pillars, we hope to create games that thrill our players and have spectating for the new jobs.
+Following these pillars, we hope to create games that thrill our players and raise expectations for our new projects.
 
 # Team 
 
@@ -30,9 +30,9 @@ Following these pillars, we hope to create games that thrill our players and hav
 </p>
 
 
-we need each member to take responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager of the area and the leader. When the decision affects more than one area, all managers of these areas must agree with them. in the case of not reaching a conclusion, leader decide. 
+Each member of the team takes responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager of the area and the leader. When the decision affects more than one area, all managers of these areas must agree with them. in the case of not reaching a conclusion, leader decide. 
 
-Now we present the team:
+The team:
 
 **Lead**: Sebastián López
 
@@ -84,7 +84,7 @@ Now we present the team:
 
 # Social Media
 
-Our company thinks that the relationship with the audience is very important for this we update our social media frequently with the development of the game. This method allows us to show us with total transparency to the consumer. We also value the feedback of the followers and listen to the ideas that they propose to improve the game.
+Our company thinks that the relationship with the audience is very important. That's why we update our social media frequently with updates of the development of the game. This method allows us to show ourselves with total transparency to the consumer. We also value a lot the feedback of the followers and listen to the ideas that they propose to improve the game.
 
 <p align="center">
 <a href="https://twitter.com/PinkKingGames">
