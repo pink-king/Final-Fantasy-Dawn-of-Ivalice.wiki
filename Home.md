@@ -82,7 +82,7 @@ The team:
 
 * [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan)
 
-* [Annexos](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/10.-Annex)
+* [Annex](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/10.-Annex)
 
 # Social Media
 
