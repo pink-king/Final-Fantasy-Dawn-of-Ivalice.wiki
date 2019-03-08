@@ -64,23 +64,23 @@ The team:
 
 # Index
 
-* [General Analysis of the original game: FF Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics)
+* [General Analysis of the original game: FF Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics)
 
-* [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/2.-General-Analysis-of-our-game:-FF-Dawn-of-Ivalice)
+* [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-General-Analysis-of-our-game:-FF-Dawn-of-Ivalice)
 
-* [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/3.-Game-Design-Document)
+* [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document)
 
-* [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/4.-User-Interface-Document)
+* [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document)
 
-* [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/5.-Audio-Bible)
+* [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible)
 
-* [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/6.-Art-Bible)
+* [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible)
 
-* [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/7.-Tech-Design-Document)
+* [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document)
 
-* [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/8.-QA-Plan)
+* [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/08.-QA-Plan)
 
-* [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/9.-Production-Plan)
+* [Production Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan)
 
 # Social Media
 
