@@ -14,7 +14,6 @@
      * [Technical Profile](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#technical-profile)
      * [Plot and Narrative](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#plot-and-narrative)
      * [The Final Fantasy Tactics Series - Franchise](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#the-final-fantasy-tactics-series---franchise)
-
      * [Gameplay](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#gameplay)
            * [Combat System](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#combat-system)
            * [Mission](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#missions)
