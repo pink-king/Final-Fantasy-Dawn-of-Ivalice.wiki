@@ -30,6 +30,7 @@
           * [Action RPG](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#action-rpg)
           * [MOBA](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#moba)
           * [Rogue-Like](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#roguelike)
+          * [Metroidvania](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#metroidvania)
      * [Summary](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#summary)
      * [New Style Art](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
      * [Last Words](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
