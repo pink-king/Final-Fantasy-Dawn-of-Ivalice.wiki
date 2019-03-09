@@ -66,7 +66,7 @@
          * [Impact Effects](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#impact-effects)
      * [Music](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#music)
      * [Dialogue](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#dialogue)
-     * [Animation Sounds](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/_Sidebar/_edit)
+     * [Animation Sounds](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#animation-sounds)
      * [Future Implementations](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#future-implementations)
      * [Samples](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#samples)
          * [Music Themes](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#music-themes)
