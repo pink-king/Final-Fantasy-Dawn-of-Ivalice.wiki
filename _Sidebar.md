@@ -119,9 +119,10 @@
      * [Target Hardware](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#target-hardware)
      * [Performance Budgets](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#performace-budgets)
      * [Branching Policy](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#branching-policy)
-     * [Build delivery method](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#build-delivery-method)
+     * [Development Environment](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#development-environment)
      * [Version List](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#version-list)
      * [External Libraries](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#external-libraries)
+ * [Build delivery method](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#build-delivery-method)
 
 * [QA Plan](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/08.-QA-Plan)
    * [Tools Used](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/08.-QA-Plan#tools-used)
