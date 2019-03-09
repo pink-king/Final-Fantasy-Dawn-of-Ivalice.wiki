@@ -15,12 +15,14 @@
      * [Plot and Narrative](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#plot-and-narrative)
      * [The Final Fantasy Tactics Series - Franchise](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/1.--General-analysis-of-the-original-game:-FF-Tactics#the-final-fantasy-tactics-series---franchise)
      * [Gameplay](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#gameplay)
-           * [Combat System](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#combat-system)
-           * [Mission](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#missions)
-           * [Jobs](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#jobs)
-           * [Laws](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#laws)
+         * [Combat System](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#combat-system)
+         * [Mission](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#missions)
+         * [Jobs](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#jobs)
+         * [Laws](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#laws)
+
      * [Market positioning](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#market-positioning)
-           * [Media Critical Opinion](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#laws)
+         * [Media Critical Opinion](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#laws)
+
      * [Similar games](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#similar-games)
 
 * [Transition Process](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process)
