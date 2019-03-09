@@ -1,7 +1,7 @@
 # Final Fantasy: Dawn of Ivalice
 
 <p align="center">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/titleFF_rescaled.png" width="600">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/titleFF_rescaled.png" width="520">
 </p>
 
 Final Fantasy: Dawn of Ivalice is new version for pc based on Final Fantasy Tactics Advance. In Dawn of Ivalice, our protagonists opens and enters to a different book. In this, Marche and his friends will wake up inside a dungeon full of danger, where they must reach different levels to return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
