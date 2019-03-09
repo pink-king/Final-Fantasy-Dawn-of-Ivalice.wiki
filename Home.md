@@ -70,7 +70,7 @@ The team:
 
 * [General Analysis of the original game: FF Tactics](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics)
 
-* [General Analysis of our game: FF Dawn of Ivalice](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-General-Analysis-of-our-game:-FF-Dawn-of-Ivalice)
+* [Transition process](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-General-Analysis-of-our-game:-FF-Dawn-of-Ivalice)
 
 * [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document)
 
