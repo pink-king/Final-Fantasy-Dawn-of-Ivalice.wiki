@@ -19,10 +19,8 @@
          * [Mission](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#missions)
          * [Jobs](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#jobs)
          * [Laws](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#laws)
-
      * [Market positioning](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#market-positioning)
          * [Media Critical Opinion](#https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#laws)
-
      * [Similar games](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics#similar-games)
 
 * [Transition Process](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process)
