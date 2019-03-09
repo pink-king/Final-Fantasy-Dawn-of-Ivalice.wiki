@@ -59,7 +59,7 @@
 * [Audio Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible)
      * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#description)
      * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#references)
-     * [Sound](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/_Sidebar/_edit)
+     * [Sound](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#Sound)
          * [Ambience](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#ambience)
          * [Characters](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#characters)
          * [Enemies/Bosses](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#enemies--bosses)
