@@ -1,16 +1,17 @@
 # Final Fantasy: Dawn of Ivalice
 
 <p align="center">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/titleFF_rescaled.png" width="750">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/titleFF_rescaled.png" width="600">
 </p>
 
-Final Fantasy: Dawn of Ivalice is a new version for PC of Final Fantasy Tactics Advance, for GameBoy Advance. In Dawn of Ivalice, our protagonist opens the different parchment. In this, Marche and his friends will wake up inside a dungeon where they must reach different levels for a return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
+Final Fantasy: Dawn of Ivalice is new version for pc based on Final Fantasy Tactics Advance. In Dawn of Ivalice, our protagonists opens and enters to a different book. In this, Marche and his friends will wake up inside a dungeon full of danger, where they must reach different levels to return to the world that they knew. In these levels, our protagonists will fight to different enemies to get the level key and advance.
 
 # Pink King Games
 
 <p align="center">
-<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/Logo.png" width="512">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/Logo.png" width="320">
 </p>
+
 
 Pink King Games it's a new company of videogames born in Terrassa, Catalonia. This company has been created by a group of seven students of CITM(UPC). The members previously worked in similar projects and this moment is the first time that they work together.
 
@@ -30,41 +31,22 @@ Following these pillars, we hope to create games that thrill our players and rai
 <img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/team.jpg" width="512">
 </p>
 <p align="center">
-<a> Starting for left-up Marc doctor, Pol Racasens, Dídac Llop, Sebastian López, Carlos Peña, Gerard Clotet, Jose Antonio Prieto.</a>
+Starting for left-up Marc doctor, Pol Recasens, Dídac Llop, Sebastian López, Carlos Peña, Gerard Clotet, Jose Antonio Prieto
 </p>
 
+Each member of the team takes responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager and the leader, and of course a balanced team opinion. When the decision affects more than one area, all responsables of these areas must agree with them. in the case of not reaching a conclusion, leader decide.
 
-Each member of the team takes responsibility for an area. In this way, the entire team can give their opinion but the last decision has it the manager of the area and the leader. When the decision affects more than one area, all managers of these areas must agree with them. in the case of not reaching a conclusion, leader decide. 
+### Team and responsabilities:
 
-The team:
-
-**Lead**: Sebastián López
-
-* **Github account:** [Sebi-Lopez](https://github.com/Sebi-Lopez)
-
-**Management**: José Antonio Prieto
-
-* **Github account:** [peterMcP](https://github.com/peterMcP)
-
-**Code**: Dídac Llop
-
-* **Github account:** [didaclis](https://github.com/didaclis)
-
-**Art/audio**: Carlos Peña 
-
-* **Github account:** [CarlosUPC](https://github.com/CarlosUPC)
-
-**Design**: Marc Doctor
-
-* **Github account:** [thedoctormarc](https://github.com/thedoctormarc)
-
-**UI**: Pol Racesens
-
-* **Github account:** [PolRecasensSarra](https://github.com/PolRecasensSarra)
-
-**QA**: Gerard Clotet
-
-* **Github account:** [GerardClotet](https://github.com/GerardClotet)
+| Charge  | Responsable  |  Github Account  |
+|:-:|:-:|:-:|
+| **Lead**  | Sebastián López  | [Sebi-Lopez](https://github.com/Sebi-Lopez)  |
+| **Management** | José Antonio Prieto  | [peterMcP](https://github.com/peterMcP)  |
+| **Code**  | Dídac Llop | [didaclis](https://github.com/didaclis) |
+| **Art/audio**  | Carlos Peña : | [CarlosUPC](https://github.com/CarlosUPC)  |
+| **Design**  | Marc Doctor  | [thedoctormarc](https://github.com/thedoctormarc)  |
+| **UI** | Pol Recasens | [PolRecasensSarra](https://github.com/PolRecasensSarra)  |
+| **QA** | Gerard Clotet | [GerardClotet](https://github.com/GerardClotet)  |
 
 # Index
 
