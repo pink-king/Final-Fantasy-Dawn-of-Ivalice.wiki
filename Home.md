@@ -43,7 +43,7 @@ Each member of the team takes responsibility for an area. In this way, the entir
 | **Lead**  | Sebastián López  | [Sebi-Lopez](https://github.com/Sebi-Lopez)  |
 | **Management** | José Antonio Prieto  | [peterMcP](https://github.com/peterMcP)  |
 | **Code**  | Dídac Llop | [didaclis](https://github.com/didaclis) |
-| **Art/audio**  | Carlos Peña : | [CarlosUPC](https://github.com/CarlosUPC)  |
+| **Art/audio**  | Carlos Peña  | [CarlosUPC](https://github.com/CarlosUPC)  |
 | **Design**  | Marc Doctor  | [thedoctormarc](https://github.com/thedoctormarc)  |
 | **UI** | Pol Recasens | [PolRecasensSarra](https://github.com/PolRecasensSarra)  |
 | **QA** | Gerard Clotet | [GerardClotet](https://github.com/GerardClotet)  |
