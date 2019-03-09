@@ -79,11 +79,9 @@
     * [Assets](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/05.-Audio-Bible#assets)
 
 * [Art Bible](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible)
- 
      * [Description](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#Description)
      * [Art Mood Analysis](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#art-mood-analysis)
      * [References](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#References)
-
      * [Art Style](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#Art-Style)
         * [1. Concept Art](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#concept-art)
         * [Characters](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#characters)
@@ -97,27 +95,20 @@
         * [Characters](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#characters-1)
         * [Enviroment](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#Enviroment-1)
         * [Particles / Effects](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#34-particles--effects)
-
      * [Dimensions](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#fov-field-of-view)
         * [1. Scale](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#2-scale)
         * [2. Level of Detail](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#3-level-of-detail)
-
-
      * [Color](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#color)
         * [1. Color Palettes](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#1-Color-Palettes)
-    
      * [UI](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#UI)
         * [1. Main Menu](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#Main-Menu)
         * [2. In Game](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#In-Game)
-
      * [Fonts](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#Fonts)
-
      * [Technical Guidelines](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#Technical-Guidelines)
         * [1. Spritesheet Distribution](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#1-spritesheet-distribution)
         * [2. Exporting Format](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#2-exporting-format)
         * [3. Name Conventions](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#3-name-conventions)
         * [4. Art Tools](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#4-art-tools)
-
      * [Assets](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/06.-Art-Bible#assets)
 
 * [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document)
