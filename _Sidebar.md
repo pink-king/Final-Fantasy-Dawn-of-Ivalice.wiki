@@ -47,7 +47,6 @@
      * [Combat System](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#combat-system-and-enemies)
      * [Controls](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#controls)
      * [Units/AI/Items](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#unitsaibuildingsitems-stats) 
-     * [Quests & Puzzles](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#quests-and-puzzles-with-solutions)
 
 * [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document)
      * [UI Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document#ui-document)
