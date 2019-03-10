@@ -73,7 +73,7 @@
 
 
 * [User Interface Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document)
-     * [Menu Menu](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document#main-menu)
+     * [Main Menu](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document#main-menu)
      * [In Game](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document#in-game)
      * [Pause Menu](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document#pause-menu)
      * [Buildings](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/04.-User-Interface-Document#buildings)
