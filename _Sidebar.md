@@ -135,7 +135,7 @@
 
 * [Tech Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document)
      * [Introduction](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#introduction)
-     * [Technical Risk](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#technical-risk)
+     * [Technical Goals](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#technical-goals)
      * [UML](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#uml)
      * [Code Style](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#code-style)
      * [Target Hardware](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/07.-Tech-Design-Document#target-hardware)
