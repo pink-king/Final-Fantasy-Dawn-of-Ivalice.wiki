@@ -62,7 +62,7 @@
           * [Camera](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#camera)
           * [Gloom Effect](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#gloom-effect)
      * [Controls](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#controls)
-     * [Units/AI/Items]https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#units--ai--items-stats)
+     * [Units/AI/Items](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#units--ai--items-stats)
           * [Entities](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#entities)
                * [Player's Characters](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#players-characters)
                * [Enemies](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#enemies-1)
