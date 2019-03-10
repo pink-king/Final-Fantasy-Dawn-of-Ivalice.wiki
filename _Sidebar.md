@@ -161,7 +161,7 @@
   * [General Calendar of work](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan#general-calendar-of-work)
     * [Sprints](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan#sprints)
     * [Versions and milestones](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan#version-milestones)
-  * [Risks and contingency list](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan#risks-and-contingency)
+  * [Risks and contingency list](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan#risk-and-contingency-list)
   * [Sprint postmortems](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan#sprint-postmortems)
   * [Average time deviation](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/09.-Production-Plan#average-time-deviation)
 
