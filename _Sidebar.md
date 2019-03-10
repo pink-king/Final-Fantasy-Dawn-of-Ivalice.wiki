@@ -32,9 +32,8 @@
           * [Rogue-Like](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#roguelike)
           * [Metroidvania](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#metroidvania)
      * [Summary](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#summary)
-     * [New Style Art](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-     * [Last Words](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
-
+     * [New Style Art](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/02.-Transition-Process#new-style-art)
+     
 * [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document)
      * [Game Overview](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#game-overview)
      * [Game Pillars](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#game-pillars)
