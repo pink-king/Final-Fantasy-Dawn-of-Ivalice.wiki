@@ -36,7 +36,7 @@
      * [Last Words](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/Home)
 
 * [Game Design Document](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document)
-     * [The new game](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#the-new-game)
+     * [Game Overview](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#game-overview)
      * [Game Pillars](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#game-pillars)
      * [Narrative Structure](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#narrative-structure)
      * [Level Features](https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/03.-Game-Design-Document#level-features)
