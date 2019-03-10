@@ -119,3 +119,8 @@ PinkKingGames@gmail.com
      OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN 
      THE SOFTWARE.
 
+
+<p align="right">
+<a href="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/wiki/01.--General-analysis-of-the-original-game:-FF-Tactics">
+<img src="https://github.com/pink-king/Final-Fantasy-Dawn-of-Ivalice/blob/master/docs/wiki/homePage/Next.png" width="30">
+</p> 
