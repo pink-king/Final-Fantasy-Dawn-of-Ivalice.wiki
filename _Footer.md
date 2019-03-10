@@ -1,2 +1,2 @@
 Disclaimer: 
-We do not intend to take profit of any kind of this project. The name of Final Fantasy and some assets that we took as reference belongs to its respective owner. This is a students project for educational purposes only. 
+_We do not intend to take profit of any kind of this project. The name of Final Fantasy and some assets that we took as reference belongs to its respective owner. This is a students project for educational purposes only._
